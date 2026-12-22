@@ -1,0 +1,846 @@
+{
+ "period": {
+  "from": "2025-12-21",
+  "to": "2026-12-22"
+ },
+ "calendar": {
+  "total": 528,
+  "weeks": [
+   {
+    "start": "2025-12-21",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2025-12-28",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-01-04",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-01-11",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-01-18",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-01-25",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-02-01",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-02-08",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-02-15",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-02-22",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-03-01",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-03-08",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-03-15",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-03-22",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-03-29",
+    "levels": [
+     0,
+     0,
+     2,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "start": "2026-04-05",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-04-12",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-04-19",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-04-26",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-05-03",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-05-10",
+    "levels": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "start": "2026-05-17",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-05-24",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-05-31",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-06-07",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-06-14",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-06-21",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-06-28",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-07-05",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-07-12",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-07-19",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "start": "2026-07-26",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "start": "2026-08-02",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-08-09",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-08-16",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-08-23",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-08-30",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-09-06",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-09-13",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-09-20",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-09-27",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-10-04",
+    "levels": [
+     3,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-10-11",
+    "levels": [
+     4,
+     3,
+     1,
+     1,
+     4,
+     4,
+     2
+    ]
+   },
+   {
+    "start": "2026-10-18",
+    "levels": [
+     2,
+     3,
+     0,
+     1,
+     1,
+     2,
+     0
+    ]
+   },
+   {
+    "start": "2026-10-25",
+    "levels": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0
+    ]
+   },
+   {
+    "start": "2026-11-01",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "start": "2026-11-08",
+    "levels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-11-15",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-11-22",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-11-29",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-12-06",
+    "levels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-12-13",
+    "levels": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "start": "2026-12-20",
+    "levels": [
+     0,
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ "publicRepositories": 11,
+ "activity": {
+  "commits": {
+   "total": 434,
+   "repositories": [
+    {
+     "name": "rrcons",
+     "count": 102
+    },
+    {
+     "name": "govind",
+     "count": 22
+    },
+    {
+     "name": "instaapp",
+     "count": 17
+    },
+    {
+     "name": "hafizhfalasyah",
+     "count": 12
+    },
+    {
+     "name": "hmkt_fp_ub",
+     "count": 11
+    },
+    {
+     "name": "hismaya",
+     "count": 9
+    },
+    {
+     "name": "kripiku",
+     "count": 7
+    },
+    {
+     "name": "remot",
+     "count": 6
+    },
+    {
+     "name": "siradju",
+     "count": 3
+    },
+    {
+     "name": "enerlytix",
+     "count": 2
+    },
+    {
+     "name": "guebimbing",
+     "count": 2
+    }
+   ],
+   "private": 241
+  },
+  "pushes": {
+   "total": 214,
+   "repositories": [
+    {
+     "name": "rrcons",
+     "count": 18
+    },
+    {
+     "name": "hafizhfalasyah",
+     "count": 11
+    },
+    {
+     "name": "govind",
+     "count": 7
+    },
+    {
+     "name": "kripiku",
+     "count": 6
+    },
+    {
+     "name": "hmkt_fp_ub",
+     "count": 5
+    },
+    {
+     "name": "remot",
+     "count": 5
+    },
+    {
+     "name": "siradju",
+     "count": 2
+    },
+    {
+     "name": "enerlytix",
+     "count": 1
+    },
+    {
+     "name": "guebimbing",
+     "count": 1
+    },
+    {
+     "name": "instaapp",
+     "count": 1
+    }
+   ],
+   "private": 157
+  },
+  "pullRequests": {
+   "total": 83,
+   "repositories": [
+    {
+     "name": "rrcons",
+     "count": 17
+    },
+    {
+     "name": "govind",
+     "count": 4
+    }
+   ],
+   "private": 62
+  },
+  "reviews": {
+   "total": 0,
+   "repositories": [],
+   "private": 0
+  },
+  "issues": {
+   "total": 0,
+   "repositories": [],
+   "private": 0
+  }
+ },
+ "unspecifiedPrivate": 0,
+ "recent": [
+  {
+   "date": "2026-12-22",
+   "type": "push",
+   "repository": "hafizhfalasyah",
+   "count": 4
+  },
+  {
+   "date": "2026-12-16",
+   "type": "push",
+   "repository": "hmkt_fp_ub",
+   "count": 3
+  },
+  {
+   "date": "2026-11-08",
+   "type": "push",
+   "repository": "hafizhfalasyah",
+   "count": 2
+  },
+  {
+   "date": "2026-11-07",
+   "type": "push",
+   "repository": "hafizhfalasyah",
+   "count": 1
+  },
+  {
+   "date": "2026-10-30",
+   "type": "pullRequest",
+   "repository": "govind",
+   "url": "https://github.com/hafizhfalasyah/govind/pull/4",
+   "title": "(fix) repair admin program and testimonial flows, breeze account pages and role redirects"
+  },
+  {
+   "date": "2026-10-30",
+   "type": "push",
+   "repository": "govind",
+   "count": 3
+  },
+  {
+   "date": "2026-10-30",
+   "type": "pullRequest",
+   "repository": "govind",
+   "url": "https://github.com/hafizhfalasyah/govind/pull/3",
+   "title": "(docs) add agent handoff docs, docker stack and shared hosting deploy kit after laravel 13 audit"
+  },
+  {
+   "date": "2026-10-30",
+   "type": "pullRequest",
+   "repository": "govind",
+   "url": "https://github.com/hafizhfalasyah/govind/pull/2"
+  },
+  {
+   "date": "2026-10-30",
+   "type": "pullRequest",
+   "repository": "govind",
+   "url": "https://github.com/hafizhfalasyah/govind/pull/1",
+   "title": "(update) migrate to laravel 13 and php 8.5, bump dev tooling and preserve legacy error page and mail subjects"
+  },
+  {
+   "date": "2026-10-29",
+   "type": "push",
+   "repository": "govind",
+   "count": 1
+  },
+  {
+   "date": "2026-10-12",
+   "type": "push",
+   "repository": "rrcons",
+   "count": 5
+  },
+  {
+   "date": "2026-10-11",
+   "type": "push",
+   "repository": "rrcons",
+   "count": 11
+  }
+ ],
+ "featured": [],
+ "updatedAt": "2026-12-22T15:23:05.684Z"
+}
