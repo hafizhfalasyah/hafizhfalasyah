@@ -12,6 +12,7 @@ Fakta konten hanya berasal dari `docs/Profil Lengkap Hafizh Falasyah — Konten 
 - `pnpm dev`, `pnpm build`, `pnpm start`
 - `pnpm lint`, `pnpm typecheck`
 - `pnpm photos`: grading foto dari `assets/photos/source` ke `public/photos`
+- `pnpm readme`: membangun `README.md` profil GitHub dan kartu SVG di `.github/assets` dari `src/content`; jalankan setelah konten berubah. Kartu aktivitas dibuat harian oleh GitHub Actions ke branch `output`. Dependensi dev `fontkit` hanya untuk mengubah teks kartu menjadi path, karena SVG di GitHub tidak memuat font luar.
 - `pnpm check`: pemeriksaan rilis (nomor telepon, foto terlarang, em dash, teks terlarang, metadata, hreflang, sitemap, heading, struktur JSON-LD)
 
 ## Struktur

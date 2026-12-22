@@ -1,0 +1,53 @@
+name: Profile activity cards
+
+on:
+  schedule:
+    - cron: "17 0 * * *" # 07:17 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+
+      - name: Install dependencies
+        run: |
+          corepack enable
+          pnpm install --frozen-lockfile
+
+      - name: Render cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/profile/activity.mjs "$RUNNER_TEMP/cards"
+
+      - name: Publish to the output branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin output > /dev/null; then
+            git fetch --depth=1 origin output
+            git worktree add -B output "$RUNNER_TEMP/output" FETCH_HEAD
+          else
+            git worktree add --detach "$RUNNER_TEMP/output"
+            git -C "$RUNNER_TEMP/output" checkout --orphan output
+            git -C "$RUNNER_TEMP/output" rm -rfq .
+          fi
+          cp "$RUNNER_TEMP/cards/"* "$RUNNER_TEMP/output/"
+          cd "$RUNNER_TEMP/output"
+          git add -A
+          git diff --cached --quiet || git commit -qm "(chore) refresh github activity cards"
+          git push origin output
