@@ -31,3 +31,6 @@ next-env.d.ts
 *.log
 .pnpm-debug.log*
 /.playwright-mcp/
+
+# salinan lokal branch output: data GitHub dan kartu README
+/.profile/

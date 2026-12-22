@@ -14,7 +14,8 @@
     "typecheck": "next typegen && tsc --noEmit",
     "photos": "node scripts/grade-photos.mjs",
     "check": "node scripts/check-release.mjs",
-    "readme": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/profile/build.mjs"
+    "readme": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/profile/build.mjs",
+    "readme:data": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/profile/github.mjs"
   },
   "dependencies": {
     "@gsap/react": "2.1.2",

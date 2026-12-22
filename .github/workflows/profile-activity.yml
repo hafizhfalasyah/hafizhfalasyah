@@ -1,8 +1,21 @@
-name: Profile activity cards
+name: Profile readme
 
 on:
   schedule:
-    - cron: "17 0 * * *" # 07:17 WIB
+    - cron: "17 * * * *"
+  push:
+    branches: [main]
+    # README.md sengaja tidak ada di sini, agar commit dari workflow ini tidak memicunya lagi.
+    paths:
+      - "src/content/**"
+      - "src/lib/logo.ts"
+      - "src/app/globals.css"
+      - "assets/fonts/**"
+      - "public/photos/foto-7-828.webp"
+      - "scripts/profile/**"
+      - "package.json"
+      - "pnpm-lock.yaml"
+      - ".github/workflows/profile-activity.yml"
   workflow_dispatch:
 
 permissions:
@@ -14,10 +27,14 @@ concurrency:
 
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
 
       - uses: actions/setup-node@v7
         with:
@@ -29,25 +46,66 @@ jobs:
           corepack enable
           pnpm install --frozen-lockfile
 
-      - name: Render cards
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/profile/activity.mjs "$RUNNER_TEMP/cards"
-
-      - name: Publish to the output branch
+      # Branch output berisi data valid terakhir, riwayat push, dan kartu SVG.
+      - name: Open the output branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git ls-remote --exit-code --heads origin output > /dev/null; then
-            git fetch --depth=1 origin output
-            git worktree add -B output "$RUNNER_TEMP/output" FETCH_HEAD
+          if git rev-parse --verify --quiet origin/output > /dev/null; then
+            git worktree add -B output .profile origin/output
           else
-            git worktree add --detach "$RUNNER_TEMP/output"
-            git -C "$RUNNER_TEMP/output" checkout --orphan output
-            git -C "$RUNNER_TEMP/output" rm -rfq .
+            git worktree add --detach .profile
+            git -C .profile checkout --orphan output
+            git -C .profile rm -rfq .
           fi
-          cp "$RUNNER_TEMP/cards/"* "$RUNNER_TEMP/output/"
-          cd "$RUNNER_TEMP/output"
+
+      # Bila API gagal, data.json yang lama dibiarkan dan langkah berikutnya memakainya.
+      - name: Fetch GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+        run: pnpm --silent readme:data
+
+      - name: Build the cards and README
+        run: pnpm --silent readme
+
+      # Kartu terbit lebih dulu, sehingga README tidak pernah menunjuk gambar yang belum ada.
+      - name: Publish the cards
+        working-directory: .profile
+        run: |
           git add -A
-          git diff --cached --quiet || git commit -qm "(chore) refresh github activity cards"
-          git push origin output
+          if ! git diff --cached --quiet; then
+            git commit -qm "(chore) refresh profile cards and github data"
+            git push origin output
+          fi
+
+      - name: Commit the README when its text changed
+        id: readme
+        run: |
+          if git diff --quiet -- README.md; then exit 0; fi
+          git add README.md
+          git commit -qm "(chore) refresh profile readme"
+          if git push origin main; then
+            echo "committed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::main moved during this run; the next run updates the README."
+          fi
+
+      - name: Sync staging
+        if: steps.readme.outputs.committed == 'true'
+        run: |
+          git fetch -q origin staging || exit 0
+          git checkout -q -B staging origin/staging
+          if ! git merge -q -m "(chore) merge main into staging" main; then
+            # README selalu dibangkitkan, jadi versi main yang benar. Konflik lain diserahkan ke pemilik.
+            if [ "$(git diff --name-only --diff-filter=U)" = "README.md" ]; then
+              git checkout --theirs README.md
+              git add README.md
+              git commit -q --no-edit
+            else
+              git merge --abort
+              echo "::warning::staging conflicts with main; merge it by hand."
+              exit 0
+            fi
+          fi
+          git push origin staging || echo "::warning::staging moved during this run; it syncs with the next README change."

@@ -5,7 +5,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { openSync } from "fontkit";
 
-export const ROOT = path.resolve(import.meta.dirname, "../..");
+import { ROOT } from "./state.mjs";
 
 const fontFile = (name) => openSync(path.join(ROOT, "assets/fonts", `${name}.ttf`));
 
@@ -43,6 +43,18 @@ function readTokens() {
 
 const TOKENS = readTokens();
 
+// --- Ikon: Simple Icons 16.41.0 (CC0-1.0), satu path pada kanvas 24x24. ---
+
+const iconCache = new Map();
+
+function iconPath(name) {
+  if (!iconCache.has(name)) {
+    const svg = readFileSync(path.join(import.meta.dirname, "icons", `${name}.svg`), "utf8");
+    iconCache.set(name, svg.match(/<path d="([^"]+)"/)[1]);
+  }
+  return iconCache.get(name);
+}
+
 // --- Teks ---
 
 const layoutCache = new Map();
@@ -63,16 +75,43 @@ function layout(fontKey, value) {
   return run;
 }
 
+/** Teks dari API: tanpa em dash, dan tanpa karakter yang tidak dimiliki font kartu (misalnya emoji). */
+export function cleanText(value) {
+  return [...value.replace(/\s*[\u2013\u2014]\s*/g, " - ")]
+    .filter((char) => FONTS.text.hasGlyphForCodePoint(char.codePointAt(0)))
+    .join("")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 export function measure(value, { font = "text", size, tracking = 0 }) {
   const run = layout(font, value);
   const units = run.positions.reduce((sum, position) => sum + position.xAdvance, 0);
   return (units / FONTS[font].unitsPerEm) * size + tracking * size * Math.max(0, run.glyphs.length - 1);
 }
 
+const NBSP = "\u00a0";
+
+/** Daftar dipisah koma yang hanya boleh patah di antara item, bukan di tengah nama atau sebelum angkanya. */
+export const listText = (items) => items.map((item) => item.replaceAll(" ", NBSP)).join(", ");
+
+/** Potongan terbesar yang muat: item utuh, lalu per kata, lalu per huruf untuk nama repo yang sangat panjang. */
+function fit(part, style, maxWidth) {
+  const text = part.replaceAll(NBSP, " ");
+  if (measure(text, style) <= maxWidth) return [text];
+  if (part.includes(NBSP)) return part.split(NBSP).flatMap((word) => fit(word, style, maxWidth));
+  const pieces = [""];
+  for (const char of text) {
+    if (pieces.at(-1) && measure(pieces.at(-1) + char, style) > maxWidth) pieces.push("");
+    pieces[pieces.length - 1] += char;
+  }
+  return pieces;
+}
+
 export function wrap(value, style, maxWidth) {
   const lines = [];
   let line = "";
-  for (const word of value.split(" ")) {
+  for (const word of value.split(" ").flatMap((part) => fit(part, style, maxWidth))) {
     const candidate = line ? `${line} ${word}` : word;
     if (line && measure(candidate, style) > maxWidth) {
       lines.push(line);
@@ -82,9 +121,6 @@ export function wrap(value, style, maxWidth) {
     }
   }
   if (line) lines.push(line);
-  for (const each of lines) {
-    if (measure(each, style) > maxWidth + 0.5) throw new Error(`Kata lebih lebar dari kartunya: ${each}`);
-  }
   return lines;
 }
 
@@ -117,13 +153,22 @@ export class Card {
     this.push(`<rect x="${round(x)}" y="${round(y)}" width="${round(width)}" height="${round(height)}" class="${tone}"${alpha}/>`);
   }
 
+  path(d, tone, opacity) {
+    const alpha = opacity === undefined ? "" : ` fill-opacity="${opacity}"`;
+    this.push(`<path d="${d}" class="${tone}"${alpha}/>`);
+  }
+
+  icon(name, x, y, size, tone = "ink") {
+    this.push(`<path d="${iconPath(name)}" class="${tone}" transform="translate(${round(x)} ${round(y)}) scale(${round((size / 24) * 1000) / 1000})"/>`);
+  }
+
   /** `y` adalah baseline. Mengembalikan lebar teks. */
   text(value, x, y, { font = "text", size, tone = "ink", tracking = 0, opacity, anchor = "start" }) {
     const run = layout(font, value);
     const { unitsPerEm } = FONTS[font];
     const scale = size / unitsPerEm;
     const width = measure(value, { font, size, tracking });
-    const start = anchor === "end" ? x - width : x;
+    const start = { start: x, middle: x - width / 2, end: x - width }[anchor];
     let cursor = 0;
     const uses = run.glyphs.map((glyph, index) => {
       const position = run.positions[index];
@@ -148,6 +193,11 @@ export class Card {
     const lines = wrap(value, style, maxWidth);
     lines.forEach((line, index) => this.text(line, x, top + index * lineHeight + lineHeight / 2 + style.size * 0.36, style));
     return top + lines.length * lineHeight;
+  }
+
+  /** Tepi bawah paragraf tanpa menggambarnya. */
+  measureParagraph(value, top, maxWidth, { leading = 1.45, ...style }) {
+    return top + wrap(value, style, maxWidth).length * style.size * leading;
   }
 
   /** Tautan bergaya "action link" situs: garis bawah 1px. */
@@ -192,67 +242,74 @@ export class Card {
   }
 }
 
-/** Separuh gutter di tiap sisi kartu, sehingga jarak antar kartu selalu sama. */
-export const GUTTER = 6;
-
 export const WIDE = 840;
-export const NARROW = 340;
+const NARROW = 320;
+const GAP = 12;
 
 /** Di bawah lebar ini kolom README terlalu sempit untuk dua kartu berdampingan. */
-export const NARROW_MEDIA = "(max-width: 1100px)";
+const NARROW_MEDIA = "(max-width: 1100px)";
 /** Batas lebar kartu sempit di tablet; di ponsel `max-width: 100%` yang berlaku. */
 const NARROW_DISPLAY = 440;
 
+const COLUMN = (WIDE - GAP * 5) / 6;
+
 /**
- * Satu baris bento. Setiap kartu: `{ name, span, tone, label, href, draw, narrow }`, dengan `span`
- * pecahan dari 6 kolom. `draw(card, box)` mengembalikan tepi bawah isinya; tinggi baris mengikuti isi
- * tertinggi, jadi teks yang berubah tidak pernah terpotong.
+ * Tempat kartu di grid 6 kolom. Kartu pertama dan terakhir menempel di tepi, sejajar dengan teks README;
+ * gutter hanya ada di antara kartu, separuh di tiap gambar.
  */
-export function renderRow(cards, { minHeight = 0, minNarrowHeight = 0 } = {}) {
-  const files = [];
-  const paint = (spec, theme, width, height, narrow) => {
-    const card = new Card(theme, width);
-    const box = {
-      x: GUTTER,
-      y: GUTTER,
-      width: width - GUTTER * 2,
-      height: height - GUTTER * 2,
-      narrow,
-    };
-    if (height) card.rect(box.x, box.y, box.width, box.height, spec.tone);
-    const draw = narrow ? (spec.narrow ?? spec.draw) : spec.draw;
-    const bottom = draw(card, box);
-    return { card, bottom };
-  };
-
-  const widthOf = (spec) => (WIDE * spec.span) / 6;
-  const rowHeight = Math.ceil(
-    Math.max(minHeight, ...cards.map((spec) => paint(spec, "light", widthOf(spec), 0, false).bottom + GUTTER)),
-  );
-
-  for (const spec of cards) {
-    for (const theme of ["light", "dark"]) {
-      const { card } = paint(spec, theme, widthOf(spec), rowHeight, false);
-      files.push({ file: `${spec.name}-${theme}.svg`, content: card.svg(rowHeight, spec.label) });
-    }
-    const height = Math.ceil(
-      Math.max(spec.minNarrowHeight ?? minNarrowHeight, paint(spec, "light", NARROW, 0, true).bottom + GUTTER),
-    );
-    const { card } = paint(spec, "auto", NARROW, height, true);
-    files.push({ file: `${spec.name}-narrow.svg`, content: card.svg(height, spec.label) });
-  }
-  return files;
+function slots(cards) {
+  return cards.map(({ span }, index) => {
+    const left = index === 0 ? 0 : GAP / 2;
+    const right = index === cards.length - 1 ? 0 : GAP / 2;
+    const width = COLUMN * span + GAP * (span - 1);
+    return { left, width, slot: left + width + right };
+  });
 }
 
-/** Markup satu kartu. `base` adalah folder atau URL tempat file SVG berada. */
-export function picture({ name, span, label, href }, base) {
-  const percent = Math.floor((span / 6) * 10000) / 100;
+/**
+ * Satu baris bento. Setiap kartu: `{ name, span, tone, label, href, draw }`, dengan jumlah `span` 6.
+ * `draw(card, box)` mengembalikan tepi bawah isinya; tinggi baris mengikuti isi tertinggi, jadi teks yang
+ * berubah tidak pernah terpotong. Saat pengukuran, `box.height` bernilai 0.
+ */
+export function renderRow(cards, base, { minHeight = 0 } = {}) {
+  const top = GAP / 2;
+  const paint = (spec, theme, width, box) => {
+    const card = new Card(theme, width);
+    if (box.height) card.rect(box.x, box.y, box.width, box.height, spec.tone);
+    return { card, bottom: spec.draw(card, box) };
+  };
+
+  const files = [];
+  const places = slots(cards);
+  const wideBox = (place, height) => ({ x: place.left, y: top, width: place.width, height, narrow: false });
+  const rowHeight = Math.ceil(
+    Math.max(minHeight, ...cards.map((spec, index) => paint(spec, "light", places[index].slot, wideBox(places[index], 0)).bottom + top)),
+  );
+
+  cards.forEach((spec, index) => {
+    const place = places[index];
+    for (const theme of ["light", "dark"]) {
+      const { card } = paint(spec, theme, place.slot, wideBox(place, rowHeight - GAP));
+      files.push({ file: `${spec.name}-${theme}.svg`, content: card.svg(rowHeight, spec.label) });
+    }
+    const narrowBox = (height) => ({ x: 0, y: top, width: NARROW, height, narrow: true });
+    const height = Math.ceil(paint(spec, "light", NARROW, narrowBox(0)).bottom + top);
+    const { card } = paint(spec, "auto", NARROW, narrowBox(height - GAP));
+    files.push({ file: `${spec.name}-narrow.svg`, content: card.svg(height, spec.label) });
+  });
+
+  return { files, markup: cards.map((spec, index) => picture(spec, places[index].slot / WIDE, base)).join("") };
+}
+
+/** Markup satu kartu. `base` adalah URL tempat file SVG berada, `alt` menggantikan label yang sering berubah. */
+function picture({ name, label, alt = label, href }, share, base) {
+  const percent = Math.floor(share * 10000) / 100;
   const image = [
     "<picture>",
     // Hanya query lebar di sini: GitHub menulis ulang seluruh `media` yang memuat prefers-color-scheme.
     `<source media="${NARROW_MEDIA}" srcset="${base}/${name}-narrow.svg" width="${NARROW_DISPLAY}">`,
     `<source media="(prefers-color-scheme: dark)" srcset="${base}/${name}-dark.svg">`,
-    `<img src="${base}/${name}-light.svg" width="${percent}%" align="top" alt="${escapeXml(label)}">`,
+    `<img src="${base}/${name}-light.svg" width="${percent}%" align="top" alt="${escapeXml(alt)}">`,
     "</picture>",
   ].join("");
   return href ? `<a href="${escapeXml(href)}">${image}</a>` : image;

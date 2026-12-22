@@ -6,6 +6,7 @@ docs/
 # Hanya untuk pengembangan.
 .impeccable/
 .playwright-mcp/
+.profile/
 scripts/
 CLAUDE.md
 DESIGN.md

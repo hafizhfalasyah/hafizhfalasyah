@@ -12,7 +12,11 @@ Fakta konten hanya berasal dari `docs/Profil Lengkap Hafizh Falasyah — Konten 
 - `pnpm dev`, `pnpm build`, `pnpm start`
 - `pnpm lint`, `pnpm typecheck`
 - `pnpm photos`: grading foto dari `assets/photos/source` ke `public/photos`
-- `pnpm readme`: membangun `README.md` profil GitHub dan kartu SVG di `.github/assets` dari `src/content`; jalankan setelah konten berubah. Kartu aktivitas dibuat harian oleh GitHub Actions ke branch `output`. Dependensi dev `fontkit` hanya untuk mengubah teks kartu menjadi path, karena SVG di GitHub tidak memuat font luar.
+- `pnpm readme`: membangun `README.md` profil GitHub dan kartu SVG dari `src/content` dan data GitHub terakhir di branch `output`. Hasil kartu ada di `.profile/` (tidak di-commit). `pnpm readme:data` (perlu `GITHUB_TOKEN`) mengambil data baru lebih dulu.
+- README tidak pernah disunting manual. Workflow `profile-activity.yml` berjalan tiap jam, saat data berubah di `main`, dan manual: kartu dan data masuk branch `output`, README di-commit ke `main` hanya bila teksnya berubah, lalu `staging` disinkronkan. Tarik `main` dan `staging` sebelum push.
+- Aturan privasi README: hanya repo publik milik akun ini yang boleh disebut namanya. Repo privat dan repo milik akun lain (termasuk perusahaan) hanya dihitung sebagai "private repositories"; penyaringannya di `scripts/profile/github.mjs`.
+- Repo publik bertopik `featured` otomatis masuk bagian proyek README. Ikon teknologi: Simple Icons (CC0) di `scripts/profile/icons`, didaftarkan di `ICONS` pada `build.mjs`.
+- Dependensi dev `fontkit` hanya untuk mengubah teks kartu menjadi path, karena SVG di GitHub tidak memuat font luar.
 - `pnpm check`: pemeriksaan rilis (nomor telepon, foto terlarang, em dash, teks terlarang, metadata, hreflang, sitemap, heading, struktur JSON-LD)
 
 ## Struktur
@@ -25,7 +29,7 @@ src/components/motion/ island GSAP; selalu client dan di-lazy-load
 src/components/ui/     Photo, Logo, JsonLd, tautan
 src/content/           data bertipe dwibahasa; satu-satunya tempat teks
 src/lib/               i18n, seo, json-ld, format periode, loader foto, setup GSAP
-scripts/               grading foto, pemeriksaan rilis
+scripts/               grading foto, pemeriksaan rilis, generator README profil
 assets/photos/source/  foto asli; tidak pernah disajikan
 ```
 
