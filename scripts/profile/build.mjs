@@ -398,7 +398,7 @@ const SECTIONS = {
           span: 4,
           tone: "plate-1",
           draw: solveit,
-          href: "#experience-details",
+          href: "#user-content-experience-details",
           label: `${solveitJob.title.en} at Solveit Indonesia, freelance and remote, ${solveitJob.period.en}. ${solveitJob.responsibilities.en.join(" ")}`,
         },
         {
@@ -419,7 +419,7 @@ const SECTIONS = {
       span: 3,
       tone: PROJECT_CARDS[project.slug].tone,
       draw: projectCard(project),
-      href: linkOf(project, "site") ?? linkOf(project, "github") ?? "#project-details",
+      href: linkOf(project, "site") ?? linkOf(project, "github") ?? "#user-content-project-details",
       label: summaryOf(project),
     })),
     {},
