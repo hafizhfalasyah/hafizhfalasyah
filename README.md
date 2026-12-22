@@ -181,7 +181,7 @@ In the Cyber Security Specialist program, I studied secure software development,
 | [rrcons](https://github.com/hafizhfalasyah/rrcons) | 102 | 18 | 17 | 0 | 0 |
 | [govind](https://github.com/hafizhfalasyah/govind) | 22 | 7 | 4 | 0 | 0 |
 | [instaapp](https://github.com/hafizhfalasyah/instaapp) | 17 | 1 | 0 | 0 | 0 |
-| [hafizhfalasyah](https://github.com/hafizhfalasyah/hafizhfalasyah) | 12 | 11 | 0 | 0 | 0 |
+| [hafizhfalasyah](https://github.com/hafizhfalasyah/hafizhfalasyah) | 13 | 14 | 0 | 0 | 0 |
 | [hmkt_fp_ub](https://github.com/hafizhfalasyah/hmkt_fp_ub) | 11 | 5 | 0 | 0 | 0 |
 | [hismaya](https://github.com/hafizhfalasyah/hismaya) | 9 | 0 | 0 | 0 | 0 |
 | [kripiku](https://github.com/hafizhfalasyah/kripiku) | 7 | 6 | 0 | 0 | 0 |
@@ -190,7 +190,7 @@ In the Cyber Security Specialist program, I studied secure software development,
 | [enerlytix](https://github.com/hafizhfalasyah/enerlytix) | 2 | 1 | 0 | 0 | 0 |
 | [guebimbing](https://github.com/hafizhfalasyah/guebimbing) | 2 | 1 | 0 | 0 | 0 |
 | private repositories | 241 | 157 | 62 | 0 | 0 |
-| **Total** | **434** | **214** | **83** | **0** | **0** |
+| **Total** | **435** | **217** | **83** | **0** | **0** |
 
 Rolling 12 months; the exact period and the time of the last update are on the cards above. Work in private and company repositories is counted together as "private repositories", without names.
 
@@ -199,7 +199,7 @@ Rolling 12 months; the exact period and the time of the last update are on the c
 <details>
 <summary>Recent activity with dates</summary>
 
-- 22 Dec 2026: Pushed 4 times to [hafizhfalasyah](https://github.com/hafizhfalasyah/hafizhfalasyah)
+- 22 Dec 2026: Pushed 7 times to [hafizhfalasyah](https://github.com/hafizhfalasyah/hafizhfalasyah)
 - 16 Dec 2026: Pushed 3 times to [hmkt_fp_ub](https://github.com/hafizhfalasyah/hmkt_fp_ub)
 - 8 Nov 2026: Pushed 2 times to [hafizhfalasyah](https://github.com/hafizhfalasyah/hafizhfalasyah)
 - 7 Nov 2026: Pushed once to [hafizhfalasyah](https://github.com/hafizhfalasyah/hafizhfalasyah)
