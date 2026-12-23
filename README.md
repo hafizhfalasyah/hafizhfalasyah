@@ -199,6 +199,7 @@ Rolling 12 months; the exact period and the time of the last update are on the c
 <details>
 <summary>Recent activity with dates</summary>
 
+- 23 Dec 2026: Created [affix](https://github.com/hafizhfalasyah/affix)
 - 22 Dec 2026: Pushed 7 times to [hafizhfalasyah](https://github.com/hafizhfalasyah/hafizhfalasyah)
 - 16 Dec 2026: Pushed 3 times to [hmkt_fp_ub](https://github.com/hafizhfalasyah/hmkt_fp_ub)
 - 8 Nov 2026: Pushed 2 times to [hafizhfalasyah](https://github.com/hafizhfalasyah/hafizhfalasyah)
@@ -210,6 +211,5 @@ Rolling 12 months; the exact period and the time of the last update are on the c
 - 30 Oct 2026: Opened [a pull request](https://github.com/hafizhfalasyah/govind/pull/1) in [govind](https://github.com/hafizhfalasyah/govind), "(update) migrate to laravel 13 and php 8.5, bump dev tooling and preserve legacy error page and mail subjects"
 - 29 Oct 2026: Pushed once to [govind](https://github.com/hafizhfalasyah/govind)
 - 12 Oct 2026: Pushed 5 times to [rrcons](https://github.com/hafizhfalasyah/rrcons)
-- 11 Oct 2026: Pushed 11 times to [rrcons](https://github.com/hafizhfalasyah/rrcons)
 
 </details>
