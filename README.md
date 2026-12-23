@@ -189,8 +189,9 @@ In the Cyber Security Specialist program, I studied secure software development,
 | [siradju](https://github.com/hafizhfalasyah/siradju) | 3 | 2 | 0 | 0 | 0 |
 | [enerlytix](https://github.com/hafizhfalasyah/enerlytix) | 2 | 1 | 0 | 0 | 0 |
 | [guebimbing](https://github.com/hafizhfalasyah/guebimbing) | 2 | 1 | 0 | 0 | 0 |
+| [affix](https://github.com/hafizhfalasyah/affix) | 1 | 0 | 0 | 0 | 0 |
 | private repositories | 241 | 157 | 62 | 0 | 0 |
-| **Total** | **435** | **217** | **83** | **0** | **0** |
+| **Total** | **436** | **217** | **83** | **0** | **0** |
 
 Rolling 12 months; the exact period and the time of the last update are on the cards above. Work in private and company repositories is counted together as "private repositories", without names.
 
