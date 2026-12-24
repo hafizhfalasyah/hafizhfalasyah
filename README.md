@@ -185,13 +185,13 @@ In the Cyber Security Specialist program, I studied secure software development,
 | [hmkt_fp_ub](https://github.com/hafizhfalasyah/hmkt_fp_ub) | 11 | 5 | 0 | 0 | 0 |
 | [hismaya](https://github.com/hafizhfalasyah/hismaya) | 9 | 0 | 0 | 0 | 0 |
 | [kripiku](https://github.com/hafizhfalasyah/kripiku) | 7 | 6 | 0 | 0 | 0 |
+| [affix](https://github.com/hafizhfalasyah/affix) | 6 | 5 | 0 | 0 | 0 |
 | [remot](https://github.com/hafizhfalasyah/remot) | 6 | 5 | 0 | 0 | 0 |
-| [affix](https://github.com/hafizhfalasyah/affix) | 5 | 3 | 0 | 0 | 0 |
 | [siradju](https://github.com/hafizhfalasyah/siradju) | 3 | 2 | 0 | 0 | 0 |
 | [enerlytix](https://github.com/hafizhfalasyah/enerlytix) | 2 | 1 | 0 | 0 | 0 |
 | [guebimbing](https://github.com/hafizhfalasyah/guebimbing) | 2 | 1 | 0 | 0 | 0 |
 | private repositories | 241 | 157 | 62 | 0 | 0 |
-| **Total** | **440** | **220** | **83** | **0** | **0** |
+| **Total** | **441** | **222** | **83** | **0** | **0** |
 
 Rolling 12 months; the exact period and the time of the last update are on the cards above. Work in private and company repositories is counted together as "private repositories", without names.
 
@@ -200,7 +200,7 @@ Rolling 12 months; the exact period and the time of the last update are on the c
 <details>
 <summary>Recent activity with dates</summary>
 
-- 24 Dec 2026: Pushed 3 times to [affix](https://github.com/hafizhfalasyah/affix)
+- 24 Dec 2026: Pushed 5 times to [affix](https://github.com/hafizhfalasyah/affix)
 - 23 Dec 2026: Created [affix](https://github.com/hafizhfalasyah/affix)
 - 22 Dec 2026: Pushed 7 times to [hafizhfalasyah](https://github.com/hafizhfalasyah/hafizhfalasyah)
 - 16 Dec 2026: Pushed 3 times to [hmkt_fp_ub](https://github.com/hafizhfalasyah/hmkt_fp_ub)
