@@ -700,7 +700,7 @@
    "private": 241
   },
   "pushes": {
-   "total": 222,
+   "total": 230,
    "repositories": [
     {
      "name": "rrcons",
@@ -711,16 +711,16 @@
      "count": 14
     },
     {
+     "name": "affix",
+     "count": 13
+    },
+    {
      "name": "govind",
      "count": 7
     },
     {
      "name": "kripiku",
      "count": 6
-    },
-    {
-     "name": "affix",
-     "count": 5
     },
     {
      "name": "hmkt_fp_ub",
@@ -776,6 +776,12 @@
  },
  "unspecifiedPrivate": 0,
  "recent": [
+  {
+   "date": "2026-12-26",
+   "type": "push",
+   "repository": "affix",
+   "count": 8
+  },
   {
    "date": "2026-12-24",
    "type": "push",
@@ -843,14 +849,8 @@
    "repository": "govind",
    "url": "https://github.com/hafizhfalasyah/govind/pull/1",
    "title": "(update) migrate to laravel 13 and php 8.5, bump dev tooling and preserve legacy error page and mail subjects"
-  },
-  {
-   "date": "2026-10-29",
-   "type": "push",
-   "repository": "govind",
-   "count": 1
   }
  ],
  "featured": [],
- "updatedAt": "2026-12-25T17:44:14.169Z"
+ "updatedAt": "2026-12-25T22:52:59.913Z"
 }
