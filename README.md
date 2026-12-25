@@ -185,13 +185,13 @@ In the Cyber Security Specialist program, I studied secure software development,
 | [hmkt_fp_ub](https://github.com/hafizhfalasyah/hmkt_fp_ub) | 11 | 5 | 0 | 0 | 0 |
 | [hismaya](https://github.com/hafizhfalasyah/hismaya) | 9 | 0 | 0 | 0 | 0 |
 | [kripiku](https://github.com/hafizhfalasyah/kripiku) | 7 | 6 | 0 | 0 | 0 |
-| [affix](https://github.com/hafizhfalasyah/affix) | 6 | 5 | 0 | 0 | 0 |
+| [affix](https://github.com/hafizhfalasyah/affix) | 6 | 13 | 0 | 0 | 0 |
 | [remot](https://github.com/hafizhfalasyah/remot) | 6 | 5 | 0 | 0 | 0 |
 | [siradju](https://github.com/hafizhfalasyah/siradju) | 3 | 2 | 0 | 0 | 0 |
 | [enerlytix](https://github.com/hafizhfalasyah/enerlytix) | 2 | 1 | 0 | 0 | 0 |
 | [guebimbing](https://github.com/hafizhfalasyah/guebimbing) | 2 | 1 | 0 | 0 | 0 |
 | private repositories | 241 | 157 | 62 | 0 | 0 |
-| **Total** | **441** | **222** | **83** | **0** | **0** |
+| **Total** | **441** | **230** | **83** | **0** | **0** |
 
 Rolling 12 months; the exact period and the time of the last update are on the cards above. Work in private and company repositories is counted together as "private repositories", without names.
 
@@ -200,6 +200,7 @@ Rolling 12 months; the exact period and the time of the last update are on the c
 <details>
 <summary>Recent activity with dates</summary>
 
+- 26 Dec 2026: Pushed 8 times to [affix](https://github.com/hafizhfalasyah/affix)
 - 24 Dec 2026: Pushed 5 times to [affix](https://github.com/hafizhfalasyah/affix)
 - 23 Dec 2026: Created [affix](https://github.com/hafizhfalasyah/affix)
 - 22 Dec 2026: Pushed 7 times to [hafizhfalasyah](https://github.com/hafizhfalasyah/hafizhfalasyah)
@@ -211,6 +212,5 @@ Rolling 12 months; the exact period and the time of the last update are on the c
 - 30 Oct 2026: Opened [a pull request](https://github.com/hafizhfalasyah/govind/pull/3) in [govind](https://github.com/hafizhfalasyah/govind), "(docs) add agent handoff docs, docker stack and shared hosting deploy kit after laravel 13 audit"
 - 30 Oct 2026: Opened [a pull request](https://github.com/hafizhfalasyah/govind/pull/2) in [govind](https://github.com/hafizhfalasyah/govind)
 - 30 Oct 2026: Opened [a pull request](https://github.com/hafizhfalasyah/govind/pull/1) in [govind](https://github.com/hafizhfalasyah/govind), "(update) migrate to laravel 13 and php 8.5, bump dev tooling and preserve legacy error page and mail subjects"
-- 29 Oct 2026: Pushed once to [govind](https://github.com/hafizhfalasyah/govind)
 
 </details>
