@@ -183,15 +183,15 @@ In the Cyber Security Specialist program, I studied secure software development,
 | [instaapp](https://github.com/hafizhfalasyah/instaapp) | 17 | 1 | 0 | 0 | 0 |
 | [hafizhfalasyah](https://github.com/hafizhfalasyah/hafizhfalasyah) | 13 | 14 | 0 | 0 | 0 |
 | [hmkt_fp_ub](https://github.com/hafizhfalasyah/hmkt_fp_ub) | 11 | 5 | 0 | 0 | 0 |
+| [affix](https://github.com/hafizhfalasyah/affix) | 10 | 13 | 0 | 0 | 0 |
 | [hismaya](https://github.com/hafizhfalasyah/hismaya) | 9 | 0 | 0 | 0 | 0 |
 | [kripiku](https://github.com/hafizhfalasyah/kripiku) | 7 | 6 | 0 | 0 | 0 |
-| [affix](https://github.com/hafizhfalasyah/affix) | 6 | 13 | 0 | 0 | 0 |
 | [remot](https://github.com/hafizhfalasyah/remot) | 6 | 5 | 0 | 0 | 0 |
 | [siradju](https://github.com/hafizhfalasyah/siradju) | 3 | 2 | 0 | 0 | 0 |
 | [enerlytix](https://github.com/hafizhfalasyah/enerlytix) | 2 | 1 | 0 | 0 | 0 |
 | [guebimbing](https://github.com/hafizhfalasyah/guebimbing) | 2 | 1 | 0 | 0 | 0 |
 | private repositories | 241 | 157 | 62 | 0 | 0 |
-| **Total** | **441** | **230** | **83** | **0** | **0** |
+| **Total** | **445** | **230** | **83** | **0** | **0** |
 
 Rolling 12 months; the exact period and the time of the last update are on the cards above. Work in private and company repositories is counted together as "private repositories", without names.
 
