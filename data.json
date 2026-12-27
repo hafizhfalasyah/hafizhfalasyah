@@ -4,7 +4,7 @@
   "to": "2026-12-27"
  },
  "calendar": {
-  "total": 542,
+  "total": 546,
   "weeks": [
    {
     "start": "2025-12-28",
@@ -633,7 +633,7 @@
    {
     "start": "2026-12-27",
     "levels": [
-     0
+     1
     ]
    }
   ]
@@ -641,7 +641,7 @@
  "publicRepositories": 12,
  "activity": {
   "commits": {
-   "total": 447,
+   "total": 451,
    "repositories": [
     {
      "name": "rrcons",
@@ -656,12 +656,12 @@
      "count": 17
     },
     {
-     "name": "hafizhfalasyah",
-     "count": 13
+     "name": "affix",
+     "count": 15
     },
     {
-     "name": "affix",
-     "count": 12
+     "name": "hafizhfalasyah",
+     "count": 14
     },
     {
      "name": "hmkt_fp_ub",
@@ -695,19 +695,19 @@
    "private": 241
   },
   "pushes": {
-   "total": 234,
+   "total": 242,
    "repositories": [
+    {
+     "name": "affix",
+     "count": 23
+    },
     {
      "name": "rrcons",
      "count": 18
     },
     {
-     "name": "affix",
-     "count": 17
-    },
-    {
      "name": "hafizhfalasyah",
-     "count": 14
+     "count": 16
     },
     {
      "name": "govind",
@@ -772,6 +772,18 @@
  "unspecifiedPrivate": 0,
  "recent": [
   {
+   "date": "2026-12-27",
+   "type": "push",
+   "repository": "hafizhfalasyah",
+   "count": 2
+  },
+  {
+   "date": "2026-12-27",
+   "type": "push",
+   "repository": "affix",
+   "count": 6
+  },
+  {
    "date": "2026-12-26",
    "type": "push",
    "repository": "affix",
@@ -831,21 +843,8 @@
    "repository": "govind",
    "url": "https://github.com/hafizhfalasyah/govind/pull/3",
    "title": "(docs) add agent handoff docs, docker stack and shared hosting deploy kit after laravel 13 audit"
-  },
-  {
-   "date": "2026-10-30",
-   "type": "pullRequest",
-   "repository": "govind",
-   "url": "https://github.com/hafizhfalasyah/govind/pull/2"
-  },
-  {
-   "date": "2026-10-30",
-   "type": "pullRequest",
-   "repository": "govind",
-   "url": "https://github.com/hafizhfalasyah/govind/pull/1",
-   "title": "(update) migrate to laravel 13 and php 8.5, bump dev tooling and preserve legacy error page and mail subjects"
   }
  ],
  "featured": [],
- "updatedAt": "2026-12-27T00:45:52.586Z"
+ "updatedAt": "2026-12-27T13:46:26.104Z"
 }
