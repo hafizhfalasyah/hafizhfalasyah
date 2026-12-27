@@ -155,6 +155,8 @@ components:
 
 # Design System: Portofolio Hafizh Falasyah
 
+> **Status: tidak mengikat.** Dokumen ini menggambarkan UI yang berjalan sekarang, termasuk bagian Do's and Don'ts. Arah baru diputuskan di F1 (`docs/plan.md`), dan isi file ini diganti di fase itu.
+
 ## Overview
 
 **Creative North Star: "Maket Kartu"**

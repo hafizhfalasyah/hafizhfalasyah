@@ -8,11 +8,11 @@ web
 
 ## Stack
 
-Next.js App Router dengan SSG, TypeScript strict, Tailwind CSS 4, dan pnpm, dideploy ke Vercel (dipilih pemilik). Animasi memakai GSAP dan Lenis. Scaffold di commit awal `24eb90c` tidak dipulihkan; proyek dibuat ulang tanpa boilerplate.
+Next.js App Router dengan SSG, TypeScript strict, Tailwind CSS 4, dan pnpm. Hosting saat ini Vercel, dan pindah ke Cloudflare di F5 selama gratis 100% (`docs/plan.md`). Animasi memakai GSAP dan Lenis. Scaffold di commit awal `24eb90c` tidak dipulihkan; proyek dibuat ulang tanpa boilerplate.
 
 ## Users
 
-**Audiens utama: recruiter/HR tech dan tech lead** yang sedang menilai Hafizh sebagai kandidat Software Engineer full-time.
+**Audiens utama: recruiter/HR tech dan tech lead** yang sedang menilai Hafizh sebagai kandidat Software Engineer full-time, yang tersedia mulai Januari 2027.
 
 - Recruiter/HR tech perlu memastikan kecocokan peran, pengalaman, pendidikan, dan cara menghubungi.
 - Tech lead perlu menilai kedalaman teknis: arsitektur backend, API, autentikasi dan RBAC, keamanan, serta cara mengambil keputusan.
@@ -38,7 +38,15 @@ Yang membedakannya adalah gabungan fakta berikut, bukan salah satunya:
 
 ## Operating Context
 
-Hafizh bekerja dari Surabaya dan saat ini berstatus freelance remote di Solveit Indonesia sejak Januari 2024. Website akan menjadi salah satu titik evaluasi bersama CV PDF, LinkedIn, dan GitHub.
+**Posisi saat ini.** Hanya fakta berikut yang boleh dipublikasikan:
+
+- Software Engineer Intern (Maganghub), PT Sentra Vidya Utama (SEVIMA), Agustus 2026 - sekarang.
+- Freelance remote di Solveit Indonesia sejak Januari 2024, masih berjalan.
+- Terbuka untuk posisi full-time mulai Januari 2027.
+
+Tugas, proyek, dan teknologi di SEVIMA tidak ditulis di mana pun sampai pemilik memberi teks yang boleh terbit.
+
+Hafizh berbasis di Surabaya. Website akan menjadi salah satu titik evaluasi bersama CV PDF, LinkedIn, dan GitHub.
 
 ## Capabilities and Constraints
 
@@ -51,22 +59,22 @@ Hafizh bekerja dari Surabaya dan saat ini berstatus freelance remote di Solveit 
 - Lima halaman studi kasus: empat proyek unggulan ditambah SIRADJU. ReMot hanya satu baris di Penghargaan.
 - Teks fungsional seperti label navigasi, alt text, dan halaman 404 boleh ditulis di luar file profil, asalkan tidak memuat fakta atau klaim baru.
 - Teks Inggris memakai kalimat dari CV jika tersedia, sisanya terjemahan langsung, dan ditinjau pemilik sebelum rilis.
-- Rilis awal memakai subdomain vercel.app; domain sendiri menyusul.
+- Rilis memakai subdomain gratis dari penyedia hosting; domain sendiri menyusul.
 
 **Status terverifikasi pada 2026-11-06**
 
 - Keempat repositori GitHub proyek dapat diakses publik, dan `hismaya.com` hidup.
-- `www.govindabraenterprise.com` mengembalikan 503. Pemilik memutuskan tautannya tetap ditampilkan.
+- `www.govindabraenterprise.com` tidak membuka situs klien saat dicek pada 2026-12-22. Pemilik memutuskan tautannya tetap ditampilkan (2026-12-27); domainnya diperiksa lagi sebelum rilis.
 
 **Terminologi**
 
-Gunakan nama apa adanya: Hismaya Cahaya Rahayu, Govind Abra Enterprise, Kripiku, Mentorin Education, SIRADJU, ReMot, Solveit Indonesia.
+Gunakan nama apa adanya: Hismaya Cahaya Rahayu, Govind Abra Enterprise, Kripiku, Mentorin Education, SIRADJU, ReMot, Solveit Indonesia, PT Sentra Vidya Utama (SEVIMA), Maganghub.
 
 ## Brand Commitments
 
 - **Nama dan peran:** Hafizh Falasyah, Software Engineer.
 - **Register:** brand.
-- **Kepribadian:** monochrome, editorial, presisi, tenang, percaya diri, engineering-minded.
+- **Kepribadian:** presisi, tenang, percaya diri, engineering-minded. Bahasa visualnya diputuskan di F1.
 - **Anti-referensi (mengikat):** template portofolio developer generik, yaitu gradient ungu, glassmorphism, card grid seragam, emoji sebagai ikon, eyebrow chip di atas hero, dan copy generik.
 - **Tagline utama:** "Membangun perangkat lunak yang aman, skalabel, mudah dirawat, dan berfokus pada pengguna, dari kebutuhan bisnis hingga produksi."
 - **Suara:** orang pertama, lugas, dan bertumpu pada hal yang dikerjakan, sesuai file profil.
@@ -99,9 +107,9 @@ Gunakan nama apa adanya: Hismaya Cahaya Rahayu, Govind Abra Enterprise, Kripiku,
 - `foto-6.JPG`: dari belakang di koridor, membawa map Universitas Negeri Malang.
 - `foto-7.JPG`: duduk di bangku biru sambil melihat jam tangan.
 
-Semua foto melewati grading monochrome yang identik lewat skrip yang dapat diulang.
+Semua foto melewati grading yang identik lewat skrip yang dapat diulang. Saat ini hasilnya monochrome; perlakuan foto berikutnya diputuskan di F1.
 
-**CV:** `public/cv/hafizh-falasyah-cv.pdf`, berbahasa Inggris. Daftar proyek pilihannya memuat Hismaya, Mentorin, dan Kripiku, tanpa Govind Abra Enterprise.
+**CV:** `public/cv/hafizh-falasyah-cv.pdf`, berbahasa Inggris. Daftar proyek pilihannya memuat Hismaya, Mentorin, dan Kripiku, tanpa Govind Abra Enterprise. SEVIMA dan ketersediaan Januari 2027 belum ada di CV; disinkronkan di F4.
 
 **Tidak tersedia, dan tidak boleh dibuat-buat**
 

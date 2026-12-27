@@ -135,7 +135,7 @@ export const escapeXml = (value) =>
  * `theme`: "light" atau "dark" untuk varian lebar (dipilih <picture>), "auto" untuk varian sempit,
  * yang mengikuti tema sistem lewat CSS di dalam SVG.
  */
-export class Card {
+class Card {
   constructor(theme, width) {
     this.theme = theme;
     this.width = width;
@@ -242,7 +242,7 @@ export class Card {
   }
 }
 
-export const WIDE = 840;
+const WIDE = 840;
 const NARROW = 320;
 const GAP = 12;
 

@@ -1,0 +1,34 @@
+#!/bin/sh
+# Menegakkan "Push" di .claude/rules/delivery.md: staging dulu, lalu commit yang sama ke main, tanpa force.
+
+remote=$1
+
+refuse() {
+    echo "pre-push: $1" >&2
+    exit 1
+}
+
+while read -r _ local_sha remote_ref remote_sha; do
+    case $remote_ref in
+        refs/heads/staging | refs/heads/main) ;;
+        *) continue ;;
+    esac
+
+    # SHA yang seluruhnya nol berarti branch dihapus (lokal) atau belum ada (remote).
+    case $local_sha in
+        *[!0]*) ;;
+        *) refuse "$remote_ref tidak boleh dihapus." ;;
+    esac
+
+    case $remote_sha in
+        *[!0]*)
+            git merge-base --is-ancestor "$remote_sha" "$local_sha" 2>/dev/null ||
+                refuse "$remote_ref punya commit yang belum Anda ambil. Fetch dan integrasikan dulu."
+            ;;
+    esac
+
+    if [ "$remote_ref" = refs/heads/main ]; then
+        staging_sha=$(git ls-remote "$remote" refs/heads/staging | cut -f 1)
+        [ "$staging_sha" = "$local_sha" ] || refuse 'dorong commit ini ke staging dulu.'
+    fi
+done

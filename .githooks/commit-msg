@@ -1,0 +1,14 @@
+#!/bin/sh
+# Menegakkan "Commit" di .claude/rules/delivery.md.
+
+types='add|update|fix|remove|refactor|docs|test|chore|merge'
+
+if ! sed '/^#/d' "$1" | head -n 1 | grep -Eq "^\(($types)\) [^[:space:]]"; then
+    echo "commit-msg: baris pertama harus seperti \"(update) specific summary\". Type: $types" >&2
+    exit 1
+fi
+
+if grep -Eiq '^[[:space:]]*co-authored-by:|generated with' "$1"; then
+    echo 'commit-msg: hapus baris atribusi.' >&2
+    exit 1
+fi

@@ -8,6 +8,9 @@ docs/
 .playwright-mcp/
 .profile/
 scripts/
+.claude/
+.githooks/
+AGENTS.md
 CLAUDE.md
 DESIGN.md
 PRODUCT.md

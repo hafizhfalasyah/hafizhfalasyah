@@ -1,0 +1,2 @@
+# Hook dijalankan sh, yang gagal membaca CRLF.
+/.githooks/* text eol=lf
