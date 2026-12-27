@@ -181,7 +181,7 @@ In the Cyber Security Specialist program, I studied secure software development,
 | [rrcons](https://github.com/hafizhfalasyah/rrcons) | 102 | 18 | 17 | 0 | 0 |
 | [govind](https://github.com/hafizhfalasyah/govind) | 22 | 7 | 4 | 0 | 0 |
 | [instaapp](https://github.com/hafizhfalasyah/instaapp) | 17 | 1 | 0 | 0 | 0 |
-| [affix](https://github.com/hafizhfalasyah/affix) | 15 | 23 | 0 | 0 | 0 |
+| [affix](https://github.com/hafizhfalasyah/affix) | 15 | 29 | 0 | 0 | 0 |
 | [hafizhfalasyah](https://github.com/hafizhfalasyah/hafizhfalasyah) | 15 | 18 | 0 | 0 | 0 |
 | [hmkt_fp_ub](https://github.com/hafizhfalasyah/hmkt_fp_ub) | 11 | 5 | 0 | 0 | 0 |
 | [hismaya](https://github.com/hafizhfalasyah/hismaya) | 9 | 0 | 0 | 0 | 0 |
@@ -191,7 +191,7 @@ In the Cyber Security Specialist program, I studied secure software development,
 | [enerlytix](https://github.com/hafizhfalasyah/enerlytix) | 2 | 1 | 0 | 0 | 0 |
 | [guebimbing](https://github.com/hafizhfalasyah/guebimbing) | 2 | 1 | 0 | 0 | 0 |
 | private repositories | 241 | 157 | 62 | 0 | 0 |
-| **Total** | **452** | **244** | **83** | **0** | **0** |
+| **Total** | **452** | **250** | **83** | **0** | **0** |
 
 Rolling 12 months; the exact period and the time of the last update are on the cards above. Work in private and company repositories is counted together as "private repositories", without names.
 
@@ -200,6 +200,7 @@ Rolling 12 months; the exact period and the time of the last update are on the c
 <details>
 <summary>Recent activity with dates</summary>
 
+- 28 Dec 2026: Pushed 6 times to [affix](https://github.com/hafizhfalasyah/affix)
 - 27 Dec 2026: Pushed 4 times to [hafizhfalasyah](https://github.com/hafizhfalasyah/hafizhfalasyah)
 - 27 Dec 2026: Pushed 6 times to [affix](https://github.com/hafizhfalasyah/affix)
 - 26 Dec 2026: Pushed 12 times to [affix](https://github.com/hafizhfalasyah/affix)
@@ -211,6 +212,5 @@ Rolling 12 months; the exact period and the time of the last update are on the c
 - 7 Nov 2026: Pushed once to [hafizhfalasyah](https://github.com/hafizhfalasyah/hafizhfalasyah)
 - 30 Oct 2026: Opened [a pull request](https://github.com/hafizhfalasyah/govind/pull/4) in [govind](https://github.com/hafizhfalasyah/govind), "(fix) repair admin program and testimonial flows, breeze account pages and role redirects"
 - 30 Oct 2026: Pushed 3 times to [govind](https://github.com/hafizhfalasyah/govind)
-- 30 Oct 2026: Opened [a pull request](https://github.com/hafizhfalasyah/govind/pull/3) in [govind](https://github.com/hafizhfalasyah/govind), "(docs) add agent handoff docs, docker stack and shared hosting deploy kit after laravel 13 audit"
 
 </details>
