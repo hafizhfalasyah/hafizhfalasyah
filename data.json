@@ -1,10 +1,10 @@
 {
  "period": {
   "from": "2025-12-28",
-  "to": "2026-12-29"
+  "to": "2026-12-30"
  },
  "calendar": {
-  "total": 1404,
+  "total": 1412,
   "weeks": [
    {
     "start": "2025-12-28",
@@ -635,7 +635,8 @@
     "levels": [
      1,
      2,
-     3
+     3,
+     1
     ]
    }
   ]
@@ -771,7 +772,7 @@
    "private": 0
   }
  },
- "unspecifiedPrivate": 852,
+ "unspecifiedPrivate": 860,
  "recent": [
   {
    "date": "2026-12-28",
@@ -847,5 +848,5 @@
   }
  ],
  "featured": [],
- "updatedAt": "2026-12-29T17:59:12.058Z"
+ "updatedAt": "2026-12-30T06:22:28.309Z"
 }
