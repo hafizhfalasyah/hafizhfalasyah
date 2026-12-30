@@ -193,7 +193,7 @@ In the Cyber Security Specialist program, I studied secure software development,
 | private repositories | 241 | 157 | 62 | 0 | 0 |
 | **Total** | **457** | **254** | **83** | **0** | **0** |
 
-GitHub also reports 852 private contributions without saying which type they are.
+GitHub also reports 860 private contributions without saying which type they are.
 
 Rolling 12 months; the exact period and the time of the last update are on the cards above. Work in private and company repositories is counted together as "private repositories", without names.
 
