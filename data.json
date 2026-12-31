@@ -4,7 +4,7 @@
   "to": "2026-12-31"
  },
  "calendar": {
-  "total": 1422,
+  "total": 1426,
   "weeks": [
    {
     "start": "2025-12-28",
@@ -642,15 +642,11 @@
    }
   ]
  },
- "publicRepositories": 12,
+ "publicRepositories": 11,
  "activity": {
   "commits": {
-   "total": 457,
+   "total": 355,
    "repositories": [
-    {
-     "name": "rrcons",
-     "count": 102
-    },
     {
      "name": "govind",
      "count": 22
@@ -749,12 +745,8 @@
    "private": 157
   },
   "pullRequests": {
-   "total": 83,
+   "total": 66,
    "repositories": [
-    {
-     "name": "rrcons",
-     "count": 17
-    },
     {
      "name": "govind",
      "count": 4
@@ -773,7 +765,7 @@
    "private": 0
   }
  },
- "unspecifiedPrivate": 870,
+ "unspecifiedPrivate": 994,
  "recent": [
   {
    "date": "2026-12-28",
@@ -849,5 +841,5 @@
   }
  ],
  "featured": [],
- "updatedAt": "2026-12-31T02:40:46.061Z"
+ "updatedAt": "2026-12-31T10:51:58.360Z"
 }
