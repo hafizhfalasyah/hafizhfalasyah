@@ -178,7 +178,6 @@ In the Cyber Security Specialist program, I studied secure software development,
 
 | Repository | Commits | Pushes | Pull requests | Reviews | Issues |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [rrcons](https://github.com/hafizhfalasyah/rrcons) | 102 | 18 | 17 | 0 | 0 |
 | [govind](https://github.com/hafizhfalasyah/govind) | 22 | 7 | 4 | 0 | 0 |
 | [affix](https://github.com/hafizhfalasyah/affix) | 20 | 33 | 0 | 0 | 0 |
 | [instaapp](https://github.com/hafizhfalasyah/instaapp) | 17 | 1 | 0 | 0 | 0 |
@@ -190,10 +189,11 @@ In the Cyber Security Specialist program, I studied secure software development,
 | [siradju](https://github.com/hafizhfalasyah/siradju) | 3 | 2 | 0 | 0 | 0 |
 | [enerlytix](https://github.com/hafizhfalasyah/enerlytix) | 2 | 1 | 0 | 0 | 0 |
 | [guebimbing](https://github.com/hafizhfalasyah/guebimbing) | 2 | 1 | 0 | 0 | 0 |
+| [rrcons](https://github.com/hafizhfalasyah/rrcons) | 0 | 18 | 0 | 0 | 0 |
 | private repositories | 241 | 157 | 62 | 0 | 0 |
-| **Total** | **457** | **254** | **83** | **0** | **0** |
+| **Total** | **355** | **254** | **66** | **0** | **0** |
 
-GitHub also reports 870 private contributions without saying which type they are.
+GitHub also reports 994 private contributions without saying which type they are.
 
 Rolling 12 months; the exact period and the time of the last update are on the cards above. Work in private and company repositories is counted together as "private repositories", without names.
 
