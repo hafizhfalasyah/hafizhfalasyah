@@ -4,7 +4,7 @@
   "to": "2027-01-01"
  },
  "calendar": {
-  "total": 1432,
+  "total": 1433,
   "weeks": [
    {
     "start": "2025-12-28",
@@ -766,7 +766,7 @@
    "private": 0
   }
  },
- "unspecifiedPrivate": 1000,
+ "unspecifiedPrivate": 1001,
  "recent": [
   {
    "date": "2026-12-28",
@@ -842,5 +842,5 @@
   }
  ],
  "featured": [],
- "updatedAt": "2027-01-01T00:33:07.752Z"
+ "updatedAt": "2027-01-01T08:16:49.638Z"
 }
